@@ -1,0 +1,32 @@
+2026-12-21 14:20:20,625 [ERROR] Критическая ошибка при запуске
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 2184, in __call__
+    args = self.subst(*args)
+  File "C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1841, in _substitute
+    e.widget = self._nametowidget(W)
+               ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1721, in nametowidget
+    w = w._root()
+TypeError: 'CTkScrollableFrame' object is not callable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\NullDesk\main.py", line 19, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\admin\Desktop\NullDesk\main.py", line 14, in main
+    App().mainloop()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\Desktop\NullDesk\.venv\Lib\site-packages\customtkinter\windows\ctk_tk.py", line 170, in mainloop
+    super().mainloop(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1649, in mainloop
+    self.tk.mainloop(n)
+    ~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 2189, in __call__
+    self.widget._report_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Python\pythoncore-3.15-64\Lib\tkinter\__init__.py", line 1855, in _report_exception
+    root = self._root()
+TypeError: 'CTkScrollableFrame' object is not callable
